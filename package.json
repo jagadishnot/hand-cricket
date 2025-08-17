@@ -1,12 +1,21 @@
 {
   "name": "hand-cricket-game",
   "version": "1.0.0",
+  "description": "A hand cricket game using React and AI hand detection",
   "main": "index.js",
   "scripts": {
+    "start": "serve -s build",
+    "build": "react-scripts build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["react", "hand-cricket", "game", "hand-detection"],
+  "author": "Your Name",
   "license": "ISC",
-  "description": ""
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "serve": "^14.2.0",
+    "lodash.debounce": "^4.0.8"
+  }
 }
